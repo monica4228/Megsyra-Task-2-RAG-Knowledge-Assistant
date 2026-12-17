@@ -1,0 +1,15 @@
+
+# API keys and secrets
+.env
+backend/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB database
+vector_store/
+
+# Virtual environment
+venv/
+.venv/
